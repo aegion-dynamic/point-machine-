@@ -9729,7 +9729,7 @@
 	(gr_text "RAJ"
 		(locked yes)
 		(at 161 72.9 0)
-		(layer "F.SilkS" knockout)
+		(layer "F.SilkS")
 		(uuid "695da248-9157-4e3c-9119-41225fa30a84")
 		(effects
 			(font
